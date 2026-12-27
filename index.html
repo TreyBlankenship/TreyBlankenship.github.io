@@ -1,86 +1,84 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Lawrence “Trey” Blankenship</title>
-    <meta name="description" content="Backend-focused computer science student. Portfolio and projects." />
-      <link rel="stylesheet" href="assets/css/styles.css" />
-  </head>
-  <body>
-    <main id="content">
-  <h1>Lawrence “Trey” Blankenship</h1>
-  <p>Computer Science student focused on backend systems, infrastructure, and distributed architecture.</p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lawrence "Trey" Blankenship</title>
+<style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #5c5c5c;
+    --rule: #e2e2e2;
+    --link: #1a4f8a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.6;
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+    font-size: 17px;
+  }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 0 0 0.4rem;
+    letter-spacing: -0.01em;
+  }
+  .tagline {
+    color: var(--muted);
+    margin: 0 0 2.5rem;
+  }
+  h2 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 2.5rem 0 0.9rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 1.1rem; }
+  ul { margin: 0; padding-left: 1.2rem; }
+  li { margin-bottom: 0.4rem; }
+  a { color: var(--link); }
+  a:hover { text-decoration: none; }
+  .links a { margin-right: 1.5rem; }
+  @media (max-width: 480px) {
+    body { padding: 2.5rem 1.25rem 4rem; font-size: 16px; }
+    h1 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
 
-  <section id="about" class="card">
-    <h2>About</h2>
-    <p>
-      Backend-focused computer science student building deep systems knowledge.
-      Focused on data structures, clean architecture, and shipping production-ready tools.
-    </p>
-  </section>
+<h1>Lawrence &ldquo;Trey&rdquo; Blankenship</h1>
+<p class="tagline">Computer science student at Kennesaw State. Career changer, nine years in automotive service.</p>
 
-  <section id="skills" class="card">
-    <h2>Skills</h2>
-    <ul>
-      <li>JavaScript / Node.js</li>
-      <li>Git & GitHub Workflow</li>
-      <li>Data Structures & Algorithms</li>
-      <li>Systems Fundamentals</li>
-    </ul>
-  </section>
+<h2>About</h2>
+<p>I spent nine years as an automotive service advisor, diagnosing problems, explaining technical work to people who didn't want to hear it, and keeping a service department running. Somewhere in there I realized I'd rather build the software than fight it.</p>
+<p>I started a computer science degree at Kennesaw State and I'm carrying a 3.8 GPA while working full time. Long term I'm aiming at backend and infrastructure work.</p>
 
-  <section id="projects" class="card">
-  <h2>Projects</h2>
+<h2>Currently</h2>
+<ul>
+  <li>BS Computer Science, Kennesaw State University (expected 2030)</li>
+  <li>Studying for the AWS Certified Cloud Practitioner certification</li>
+  <li>Python, Git, and the command line</li>
+</ul>
 
-  <div class="project">
-    <h3><a href="https://github.com/TreyBlankenship/dsa" target="_blank" rel="noreferrer">DSA Reps</a></h3>
-    <p>Daily data structures & algorithms practice with clean solutions and notes.</p>
-    <ul>
-      <li>Language: JavaScript</li>
-      <li>Focus: Arrays, strings, hash maps, stacks/queues, trees, graphs</li>
-      <li>Signal: Consistent reps + readable implementations</li>
-    </ul>
-  </div>
+<h2>Projects</h2>
+<p>Nothing here yet. First one is in progress and this page will be updated when it ships.</p>
 
-  <div class="project">
-    <h3><a href="https://github.com/TreyBlankenship/cli-tools" target="_blank" rel="noreferrer">CLI Tools</a></h3>
-    <p>Small command-line utilities that automate real workflows.</p>
-    <ul>
-      <li>Language: Node.js</li>
-      <li>Focus: Parsing, filesystem, args, output formatting</li>
-      <li>Signal: Shipped tools with predictable behavior</li>
-    </ul>
-  </div>
+<h2>Links</h2>
+<p class="links">
+  <a href="https://github.com/TreyBlankenship">GitHub</a>
+  <a href="https://linkedin.com/in/your-profile">LinkedIn</a>
+  <a href="mailto:your@email.com">Email</a>
+</p>
 
-  <div class="project">
-    <h3><a href="https://github.com/TreyBlankenship/system-design-notes" target="_blank" rel="noreferrer">System Design Notes</a></h3>
-    <p>Structured notes on scalability, reliability, and distributed systems fundamentals.</p>
-    <ul>
-      <li>Focus: Caching, load balancing, queues, data modeling</li>
-      <li>Artifacts: Diagrams + concise design writeups</li>
-      <li>Signal: Fundamentals applied, not copied</li>
-    </ul>
-  </div>
-
-  <div class="project">
-    <h3><a href="https://github.com/TreyBlankenship/portfolio" target="_blank" rel="noreferrer">Portfolio Site</a></h3>
-    <p>This site—built with disciplined Git workflow and incremental improvements.</p>
-    <ul>
-      <li>Hosted: GitHub Pages + custom domain</li>
-      <li>Focus: Clean HTML/CSS, structure, iteration</li>
-      <li>Signal: Visible progress over time</li>
-    </ul>
-  </div>
-</section>
-
-  <section class="card links">
-    <h2>Links</h2>
-    <p>
-      <a href="https://github.com/TreyBlankenship" target="_blank" rel="noreferrer">GitHub</a>
-      <a href="mailto:trey.blankenship21@yahoo.com">Email</a>
-    </p>
-  </section>
-</main>
-  </body>
+</body>
 </html>
