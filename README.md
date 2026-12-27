@@ -1,81 +1,30 @@
-# LawrenceBlankenship.com — Portfolio
+# lawrenceblankenship.com
 
-Live Site: https://lawrenceblankenship.com
+Personal site. Live at https://lawrenceblankenship.com
 
-## Purpose
-This repository contains the source code for my personal developer portfolio website.  
-It highlights my background, technical skills, and software projects.
+## Built with
 
-## Tech Stack
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub
-- GitHub Pages (hosting)
+- HTML
+- CSS
+- GitHub Pages
 
-## Architecture Overview
+## Structure
 
-Repository structure:
-
-TreyBlankenship.github.io
-│
-├── index.html
-├── README.md
-├── CNAME
-└── assets
-    ├── css
-    └── js
-
-index.html contains the main portfolio sections:
-About, Skills, and Projects.
-
-assets contains styling and supporting files.
-
-The CNAME file configures the custom domain.
+```
+.
+├── index.html    the whole site, styles included
+├── CNAME         custom domain config
+└── README.md
+```
 
 ## Deployment
 
-This site is deployed using GitHub Pages.
+Pushing to `main` triggers a GitHub Pages rebuild. Live within a minute or two.
 
-Deployment flow:
+## Running locally
 
-Local Development  
-→ Feature Branch  
-→ Pull Request  
-→ Merge to main  
-→ GitHub Pages Auto Deploy
-
-Production URL:
-
-https://lawrenceblankenship.com
-
-## Local Development
-
-Clone the repository:
-
-git clone https://github.com/TreyBlankenship/TreyBlankenship.github.io.git
-
-Then open index.html in your browser.
-
-## Workflow Rules
-
-No direct pushes to main.
-
-Required workflow:
-
-Feature Branch  
-→ Commit  
-→ Push  
-→ Pull Request  
-→ Merge
-
-Example:
-
-git checkout -b feature/example  
-git commit -m "example change"  
-git push origin feature/example
+Clone the repo and open `index.html` in a browser. No build step, no dependencies.
 
 ## License
 
-MIT License
+MIT
