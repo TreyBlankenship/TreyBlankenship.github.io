@@ -8,6 +8,8 @@ Personal site. Live at https://lawrenceblankenship.com
 - CSS
 - GitHub Pages
 
+The HTML and CSS in this repository were drafted with AI assistance.
+
 ## Structure
 
 ```
